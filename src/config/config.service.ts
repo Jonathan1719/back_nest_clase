@@ -7,7 +7,7 @@ export class ConfigService {
     private readonly envConfig: {[key:string]:string}
     constructor(){
         const env= process.env.NODE_ENV || 'development'
-        const envFilePath= `${__dirname}'/../../.env'${env}`
+        const envFilePath= `${__dirname}/../../../.env${env}`
         console.log("*********", envFilePath)
         if(env === 'development'){
             const envFilePath= __dirname +'/../../.env.development'
